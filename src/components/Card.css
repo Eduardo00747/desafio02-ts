@@ -1,0 +1,21 @@
+.card-hero-wrapper {
+  filter: drop-shadow(0 22px 32px rgba(101, 13, 163, 0.3));
+  z-index: 2;
+}
+
+.card-hero-panel {
+  border-radius: 20px;
+}
+
+.card-hero-mobile-bg {
+  background: linear-gradient(155deg, #b24bf3 0%, #9413dc 48%, #650da3 100%);
+  border-radius: 20px;
+}
+
+@media (min-width: 768px) {
+  .card-hero-panel,
+  .card-hero-mobile-bg {
+    background: transparent;
+    border-radius: 0;
+  }
+}
