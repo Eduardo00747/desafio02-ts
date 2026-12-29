@@ -1,6 +1,6 @@
 # Desenvolvendo o Dio Bank
 
-desenvolvido por [Nathally Souza](https://github.com/nathyts)
+desenvolvido por [Eduardo Alcântara de Souza](https://github.com/Eduardo00747)
 
 #### Projeto desenvolvido com React
 
