@@ -2,6 +2,8 @@
 
 desenvolvido por [Eduardo Alcântara de Souza](https://github.com/Eduardo00747)
 
+Link: https://desafio02-tsx.vercel.app
+
 #### Projeto desenvolvido com React
 
 ### Tecnologias
