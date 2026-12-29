@@ -2,8 +2,6 @@
 
 desenvolvido por [Eduardo Alcântara de Souza](https://github.com/Eduardo00747)
 
-Link: https://eduardo00747.github.io/desafio02-ts/
-
 #### Projeto desenvolvido com React
 
 ### Tecnologias
